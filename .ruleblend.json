@@ -75,6 +75,21 @@
           "sha256": "9bcc6eac8dbf4130f673ff4f3c24b22157851fe0701b71a89e0572c54049adb0"
         }
       ]
+    },
+    {
+      "kind": "rule",
+      "name": "code-rules",
+      "version": 4,
+      "assistant": "zcode",
+      "scope": "project",
+      "mode": "section",
+      "target": "AGENTS.md",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "sha256": "5773ab4d41933edc0fe8844ed58096ca81b6132ef9641969399277de798f4732"
+        }
+      ]
     }
   ]
 }
